@@ -1,3 +1,4 @@
 config/lanminecraft/experimental-world-confirmation.jar
+config/lanminecraft/xaero-notifications.jar
 config/log4j2.xml
 kubejs/config/defaultoptions.txt
